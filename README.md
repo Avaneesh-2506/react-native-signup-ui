@@ -43,7 +43,8 @@ This command will move the starter code to the **example** directory and create 
 
 ## Screenshot of the App
 
-![Signup Screen](./assets/app-screenshot/app_screenshot.jpeg)
+<img src="./assets/app-screenshot/app_screenshot.jpeg" alt="Signup Screen" width="300" />
+
 
 ## Learn more
 
